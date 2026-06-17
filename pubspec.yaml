@@ -1,0 +1,28 @@
+name: menu_optimizer
+description: Internal hospitality menu costing and profitability operations app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_mlkit_text_recognition: ^0.15.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  image_picker: ^1.2.2
+  intl: ^0.20.2
+  provider: ^6.1.5+1
+  supabase_flutter: ^2.14.2
+  uuid: ^4.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
